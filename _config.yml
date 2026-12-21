@@ -1,0 +1,8 @@
+title: 台灣玩家與跨區用戶實用指南
+description: 中國／日本／海外數位服務註冊、儲值、Apple ID 切換與避坑完整教學（金成工作室整理）
+theme: jekyll-theme-cayman
+lang: zh-TW
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+show_downloads: false
